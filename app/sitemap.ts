@@ -1,7 +1,7 @@
 import { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://lqs.llc";
+  const baseUrl = "https://www.lqs.llc";
   const lastModified = new Date();
 
   return [
