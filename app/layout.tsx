@@ -28,16 +28,16 @@ export const metadata: Metadata = {
     "LQS LLC",
     "Kevin Gunder quilting",
   ],
-  authors: [{ name: "Kevin Gunder", url: "https://lqs.llc" }],
+  authors: [{ name: "Kevin Gunder", url: "https://www.lqs.llc" }],
   creator: "LQS LLC",
-  metadataBase: new URL("https://lqs.llc"),
+  metadataBase: new URL("https://www.lqs.llc"),
   alternates: {
-    canonical: "https://lqs.llc",
+    canonical: "https://www.lqs.llc",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://lqs.llc",
+    url: "https://www.lqs.llc",
     siteName: "LQS LLC Longarm Quilting Service",
     title: "LQS LLC | Longarm Quilting Service — Moore, OK",
     description:
@@ -56,18 +56,18 @@ export const metadata: Metadata = {
 const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": "https://lqs.llc",
+  "@id": "https://www.lqs.llc",
   name: "LQS LLC Longarm Quilting Service",
   description:
     "Veteran-owned longarm quilting service in Moore, Oklahoma. Specializing in edge-to-edge quilting with premium 80/20 batting and Glide thread included. Serving quilters across Moore, Norman, Midwest City, and the greater Oklahoma City area.",
-  url: "https://lqs.llc",
+  url: "https://www.lqs.llc",
   telephone: "+14057781440",
   email: "kevin@lqs.llc",
   priceRange: "$$",
   currenciesAccepted: "USD",
   paymentAccepted: "Cash, Check, Credit Card",
-  image: "https://lqs.llc/og-image.jpg",
-  logo: "https://lqs.llc/logo.png",
+  image: "https://www.lqs.llc/og-image.jpg",
+  logo: "https://www.lqs.llc/logo.png",
   founder: {
     "@type": "Person",
     name: "Kevin Gunder",
